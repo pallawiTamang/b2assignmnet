@@ -28,14 +28,14 @@ const DEFAULT_RECIPES = [
     id: 3,
     title: "Avocado Toast",
     description: "Creamy smashed avocado on sourdough, topped with poached egg, chili flakes, and everything bagel seasoning.",
-    image: "https://images.unsplash.com/photo-1541519227354-08fa5d50c820?w=800&auto=format&fit=crop",
+    image: "https://images.pexels.com/photos/1640777/avocado-toast-1640777.jpg?w=400&h=300&auto=compress",
     category: "Breakfast",
     ingredients: "2 slices sourdough, 1 ripe avocado, 2 eggs, lemon juice, chili flakes, everything bagel seasoning, salt, olive oil",
     instructions: "Toast sourdough until golden.\nMash avocado with lemon juice and salt.\nPoach eggs in simmering water 3 min.\nSpread avocado on toast.\nTop with poached egg.\nSprinkle chili flakes and seasoning.",
     prep_time: 15,
     servings: 2,
     rating: 4.5
-  },
+},
   {
     id: 4,
     title: "Beef Tacos",
